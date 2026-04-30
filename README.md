@@ -63,3 +63,14 @@ insighta profiles export --format csv --gender male --country NG
 ## Backend URL
 
 https://hng-stage1-backend-production-4bcf.up.railway.app
+
+insighta whoami
+insighta profiles list
+insighta profiles list --gender male
+insighta profiles list --country NG --age-group adult
+insighta profiles list --min-age 25 --max-age 40
+insighta profiles list --sort-by age --order desc --page 1 --limit 10
+insighta profiles get <id>
+insighta profiles search "young males from nigeria"
+insighta profiles create --name "John Doe"  # should fail as analyst
+insighta logout
